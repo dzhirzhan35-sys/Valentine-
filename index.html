@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Happy Valentine’s Day ❤️</title>
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: 'Poppins', sans-serif;
+    }
+
+    body {
+      background: linear-gradient(135deg, #ff758c, #ff7eb3);
+      color: #fff;
+      text-align: center;
+    }
+
+    header {
+      padding: 80px 20px;
+    }
+
+    header h1 {
+      font-size: 3rem;
+      margin-bottom: 10px;
+    }
+
+    header p {
+      font-size: 1.2rem;
+      opacity: 0.9;
+    }
+
+    section {
+      padding: 60px 20px;
+      background: rgba(255,255,255,0.1);
+      margin: 20px;
+      border-radius: 20px;
+    }
+
+    section h2 {
+      font-size: 2rem;
+      margin-bottom: 20px;
+    }
+
+    .card-container {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 20px;
+    }
+
+    .card {
+      background: rgba(255,255,255,0.2);
+      padding: 30px;
+      border-radius: 20px;
+      transition: transform 0.3s ease;
+    }
+
+    .card:hover {
+      transform: scale(1.05);
+    }
+
+    footer {
+      padding: 40px 20px;
+      font-size: 0.9rem;
+      opacity: 0.8;
+    }
+
+    .heart {
+      font-size: 2rem;
+      animation: pulse 1.5s infinite;
+    }
+
+    @keyframes pulse {
+      0% { transform: scale(1); }
+      50% { transform: scale(1.2); }
+      100% { transform: scale(1); }
+    }
+  </style>
+</head>
+
+<body>
+
+  <!-- HERO -->
+  <header>
+    <h1>Happy Valentine’s Day ❤️</h1>
+    <p>A little corner of love made just for you</p>
+    <div class="heart">💖</div>
+  </header>
+
+  <!-- MESSAGE SECTION -->
+  <section>
+    <h2>My Message</h2>
+    <p>
+      <!-- Add your love message here -->
+      This is where your heartfelt message goes.  
+      Write something meaningful, romantic, or personal.
+    </p>
+  </section>
+
+  <!-- GALLERY / ITEMS SECTION -->
+  <section>
+    <h2>Memories & Surprises</h2>
+    <div class="card-container">
+      <div class="card">
+        <h3>💌 Item 1</h3>
+        <p>Add text, images, or gifts here.</p>
+      </div>
+      <div class="card">
+        <h3>🌹 Item 2</h3>
+        <p>You can customize this later.</p>
+      </div>
+      <div class="card">
+        <h3>🎁 Item 3</h3>
+        <p>Perfect spot for surprises.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    Made with ❤️ just for you
+  </footer>
+
+</body>
+</html>
